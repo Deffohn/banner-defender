@@ -1,0 +1,728 @@
+{
+  ".cursor/settings.json": {
+    "mtime": 1796888249.014674,
+    "seen": 1796888690.6879036,
+    "ast_hash": "5e1dd132de7a93a240ccdac3399c5162",
+    "semantic_hash": ""
+  },
+  "adapter-paper/build.gradle.kts": {
+    "mtime": 1797532479.5473368,
+    "seen": 1797532572.2989833,
+    "ast_hash": "e475c1071a47c325bd86007210e00869",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/BannerDefenderCommand.java": {
+    "mtime": 1797186546.2126665,
+    "seen": 1797186682.080155,
+    "ast_hash": "2374589a9a28f76450222e80a0b4150d",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/BannerDefenderPlugin.java": {
+    "mtime": 1797186602.0493057,
+    "seen": 1797186682.0801573,
+    "ast_hash": "86507a89c75a57a73fdcbecc9d723272",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/resources/config.yml": {
+    "mtime": 1797162978.0512996,
+    "seen": 1797186682.0801888,
+    "ast_hash": "f20873c63bb6c09645e8bcd0f30ce124",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/resources/plugin.yml": {
+    "mtime": 1797532479.9889388,
+    "seen": 1797532572.299026,
+    "ast_hash": "f290c4d27b36cde051224d5536e6999d",
+    "semantic_hash": ""
+  },
+  "application/build.gradle.kts": {
+    "mtime": 1787264914.1406703,
+    "seen": 1796888690.6879334,
+    "ast_hash": "fc6714f9e7864d021404b75569881b46",
+    "semantic_hash": ""
+  },
+  "application/src/test/java/fr/deffohn/bannerdefender/application/MatchUseCasesTest.java": {
+    "mtime": 1797186564.3071992,
+    "seen": 1797186682.080212,
+    "ast_hash": "892a858bdd686200004cbd291c72235a",
+    "semantic_hash": ""
+  },
+  "bootstrap/build.gradle.kts": {
+    "mtime": 1797532479.5473368,
+    "seen": 1797532572.2990522,
+    "ast_hash": "9de5ae3d179d8dd3bd93baa8da32e47a",
+    "semantic_hash": ""
+  },
+  "build.gradle.kts": {
+    "mtime": 1795082377.396848,
+    "seen": 1796888690.687955,
+    "ast_hash": "988d4395769d531b543c37ec97e35150",
+    "semantic_hash": ""
+  },
+  "domain/build.gradle.kts": {
+    "mtime": 1787264913.5326703,
+    "seen": 1796888690.6879556,
+    "ast_hash": "de3c767f6c12d58abab4c7fc6a214e06",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/BannerBreakResult.java": {
+    "mtime": 1797186423.9746556,
+    "seen": 1797186682.080217,
+    "ast_hash": "ca4f54cec0d400f4d8b3d5e3c8a36f7a",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/MatchResult.java": {
+    "mtime": 1797186423.9715858,
+    "seen": 1797186682.0802178,
+    "ast_hash": "f56cf93d263a83589faa167dafb6b029",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/daytime/DayTimeControl.java": {
+    "mtime": 1797186423.9764771,
+    "seen": 1797186682.080219,
+    "ast_hash": "5f453898a3f4ca0b0b7a43e8c75aea94",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/daytime/DayTimeDirective.java": {
+    "mtime": 1797186423.9762785,
+    "seen": 1797186682.0802202,
+    "ast_hash": "575e9babf7636feb8fba5d3b8e1b8c24",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/display/VictoryMessage.java": {
+    "mtime": 1797186423.9769819,
+    "seen": 1797186682.080221,
+    "ast_hash": "2c52be7a2e3fbe6bac5fa3ffb9328be7",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/display/VictoryMessages.java": {
+    "mtime": 1797186423.9767432,
+    "seen": 1797186682.080222,
+    "ast_hash": "c0108f5c3dd46b3c3202413ff0466b1d",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/effect/SideEffect.java": {
+    "mtime": 1797186423.9772344,
+    "seen": 1797186682.0802236,
+    "ast_hash": "d0fa5e076fe252c121ae20a66224e6dd",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/event/DomainEvent.java": {
+    "mtime": 1797186423.974452,
+    "seen": 1797186682.0802245,
+    "ast_hash": "16d3279e5289a1cd029ea9dd70102ae7",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/exception/DomainException.java": {
+    "mtime": 1797186423.9711547,
+    "seen": 1797186682.0802255,
+    "ast_hash": "740fc22f98c4d8fcb2603d0d2557e18d",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/exception/NoActiveMatchException.java": {
+    "mtime": 1797186423.9713511,
+    "seen": 1797186682.0802267,
+    "ast_hash": "664009cccfd8b0813bfb6a6dad0575c9",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/model/BlockPos.java": {
+    "mtime": 1797186423.9718368,
+    "seen": 1797186682.08024,
+    "ast_hash": "92fc2b639b38ba37465f145f861b56e1",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/model/LocationPos.java": {
+    "mtime": 1797186423.9725268,
+    "seen": 1797186682.0802412,
+    "ast_hash": "6be6d0193abed833d2b6168ef18417c5",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/model/MainPhase.java": {
+    "mtime": 1797186423.972261,
+    "seen": 1797186682.0802426,
+    "ast_hash": "13218dbe310ce84a9dd3b2d46d7486ba",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/model/PlayerId.java": {
+    "mtime": 1797186423.972064,
+    "seen": 1797186682.0802438,
+    "ast_hash": "1d9ba60941ff32b608cf70ddba762fef",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/playeraction/PlayerGameAction.java": {
+    "mtime": 1797186423.9755847,
+    "seen": 1797186682.0802445,
+    "ast_hash": "97b622ddce12bfd32b5ffb82c9ae330e",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/playeraction/PlayerGameActionSerde.java": {
+    "mtime": 1797186423.9753704,
+    "seen": 1797186682.0802455,
+    "ast_hash": "b01adeed5eba0a7110d739b3f0ee579e",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/playeraction/PlayerGameActions.java": {
+    "mtime": 1797186423.9749966,
+    "seen": 1797186682.0802464,
+    "ast_hash": "4d3afe7cb02152213e0e8c5ace0797d1",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/port/AttackerSpawnSanitizer.java": {
+    "mtime": 1797186423.9707592,
+    "seen": 1797186682.0802476,
+    "ast_hash": "e64171d8fd4bc37ae765dcdaae535eb2",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/port/MatchRepository.java": {
+    "mtime": 1797186423.9705596,
+    "seen": 1797186682.0802486,
+    "ast_hash": "d93dd9274eb7281f15a335d5938aa841",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/port/TimeProvider.java": {
+    "mtime": 1797186423.9709544,
+    "seen": 1797186682.0802495,
+    "ast_hash": "3eb767e8240b867444739d5b9b38c2d6",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/repository/InMemoryMatchRepository.java": {
+    "mtime": 1797186423.975849,
+    "seen": 1797186682.080251,
+    "ast_hash": "e8daf8d2a41703cd0b52c3dda643c3ee",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/repository/SystemTimeProvider.java": {
+    "mtime": 1797186423.9760349,
+    "seen": 1797186682.080252,
+    "ast_hash": "59ebba07ca62fba5c38a03c9bad48025",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/spawn/AttackerPlacement.java": {
+    "mtime": 1797186423.9741945,
+    "seen": 1797186682.080253,
+    "ast_hash": "eec2cdc4c33730353d4ba3c6050f1111",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/spawn/AttackerPlacementState.java": {
+    "mtime": 1797186423.9729965,
+    "seen": 1797186682.0802538,
+    "ast_hash": "2a906ee7fb38627c2f302689fb65c981",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/spawn/AttackerSpawnRepartition.java": {
+    "mtime": 1797186423.9727502,
+    "seen": 1797186682.0802548,
+    "ast_hash": "8b002274db0ad465d105961b026e65ef",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/spawn/DonutAttackerSpawns.java": {
+    "mtime": 1797186423.9739516,
+    "seen": 1797186682.0802557,
+    "ast_hash": "93d2b369ff5f4fe93a6554e8d769447a",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/spawn/ListAttackerSpawns.java": {
+    "mtime": 1797186423.9732819,
+    "seen": 1797186682.0802567,
+    "ast_hash": "787d5643cf3fb3522db41d1223ce1235",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/spawn/TeleportLocationRules.java": {
+    "mtime": 1797186423.973605,
+    "seen": 1797186682.080258,
+    "ast_hash": "705a5a1aff93deca0231da5c6855645b",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/DomainBoundariesTest.java": {
+    "mtime": 1797186423.970308,
+    "seen": 1797186682.0802588,
+    "ast_hash": "29b601d2fbc570860bd050e8291dab0b",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/daytime/DayTimeControlTest.java": {
+    "mtime": 1797186423.969882,
+    "seen": 1797186682.0802598,
+    "ast_hash": "d15cde10c750a37b08ed31bcfc06b6b6",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/display/VictoryMessagesTest.java": {
+    "mtime": 1797186423.9701378,
+    "seen": 1797186682.0802608,
+    "ast_hash": "5451d0ebaff05b0c0ae216b730ba541b",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/spawn/DonutAttackerSpawnsTest.java": {
+    "mtime": 1797186423.9693432,
+    "seen": 1797186682.080266,
+    "ast_hash": "8f616e6c430a79d7b0eda0f03db72bef",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/spawn/TeleportLocationRulesTest.java": {
+    "mtime": 1797186423.9696524,
+    "seen": 1797186682.0802672,
+    "ast_hash": "96ddd99699dda56697e4f2f431729973",
+    "semantic_hash": ""
+  },
+  "gradlew": {
+    "mtime": 1795082389.6510878,
+    "seen": 1796888690.6879988,
+    "ast_hash": "794669d78aef1dd5c7d889ef618b311a",
+    "semantic_hash": ""
+  },
+  "settings.gradle.kts": {
+    "mtime": 1795077927.8394709,
+    "seen": 1796888690.6879995,
+    "ast_hash": "7dc8959d1bc2c33b048caf97d701c946",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796833759.277204,
+    "seen": 1796888690.6880002,
+    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797532479.9869928,
+    "seen": 1797532572.2991168,
+    "ast_hash": "d597239ddd4bff3618d3688b03f7a613",
+    "semantic_hash": ""
+  },
+  "docs/GAME_ACTIONS_AND_PAUSE.md": {
+    "mtime": 1797497021.2113423,
+    "seen": 1797497026.9760218,
+    "ast_hash": "08ccfd3dd9307941e7df60238534602e",
+    "semantic_hash": ""
+  },
+  "docs/RESILIENCE.md": {
+    "mtime": 1796592851.286927,
+    "seen": 1796888690.6880033,
+    "ast_hash": "19c7e73ec42ed2a8e12068519e4c56ab",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/bridge/BannerBlocks.java": {
+    "mtime": 1797186443.7130487,
+    "seen": 1797186682.0801587,
+    "ast_hash": "0926e537be3e1965bc78cbe5af8876bf",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/bridge/Locations.java": {
+    "mtime": 1797186580.4047484,
+    "seen": 1797186682.08016,
+    "ast_hash": "d853cc6f71b91593ab69bfd17962944e",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/bridge/PaperAttackerSpawnSanitizer.java": {
+    "mtime": 1797186443.7158391,
+    "seen": 1797186682.080161,
+    "ast_hash": "2d21a02390f4ffab5df76d3c70476b06",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/BdCommandContext.java": {
+    "mtime": 1797186580.3623714,
+    "seen": 1797186682.080162,
+    "ast_hash": "a9f20b116c5e0b47858d2a3353772bbc",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/BdCommandSupport.java": {
+    "mtime": 1797186580.3730712,
+    "seen": 1797186682.0801628,
+    "ast_hash": "ec8147efce187540e4708417edb07cd8",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/ForceWinBdCommand.java": {
+    "mtime": 1797186580.3832142,
+    "seen": 1797186682.0801635,
+    "ast_hash": "bb1c89a7a2fc8786466a1c7912982703",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/JoinLeaveBdCommands.java": {
+    "mtime": 1797186580.393036,
+    "seen": 1797186682.080165,
+    "ast_hash": "43546cfc6641ccd796bcc040be085589",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/LifecycleBdCommands.java": {
+    "mtime": 1797186580.403045,
+    "seen": 1797186682.0801659,
+    "ast_hash": "d945d306cabb7bdab5d3043e169fdffb",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/SetArenaBdCommand.java": {
+    "mtime": 1797186580.4133842,
+    "seen": 1797186682.080167,
+    "ast_hash": "69260c20820562027c21a2dd871333fb",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/StartMatchBdCommand.java": {
+    "mtime": 1797186580.4236755,
+    "seen": 1797186682.080168,
+    "ast_hash": "5f2c07bef3b121e22194ca564ef0b2f7",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/commands/StatusBdCommand.java": {
+    "mtime": 1797186580.4340012,
+    "seen": 1797186682.080169,
+    "ast_hash": "f54d888350cdc557a312f0d84f850c01",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/config/ArenaAttackerSpawnsConfig.java": {
+    "mtime": 1797186443.7068439,
+    "seen": 1797186682.08017,
+    "ast_hash": "62ebdb3add45be938fe657dd24b8781d",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/config/PluginConfig.java": {
+    "mtime": 1797186443.7083883,
+    "seen": 1797186682.080171,
+    "ast_hash": "ce332cdc11a204e577315d955f8b1dea",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/listener/ArenaProtectionListener.java": {
+    "mtime": 1797186524.5263162,
+    "seen": 1797186682.0801718,
+    "ast_hash": "1cd1916a682fdb057186d39d005aa960",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/listener/DefenderNoGhostListener.java": {
+    "mtime": 1797186524.5206656,
+    "seen": 1797186682.0801728,
+    "ast_hash": "12c282669f3227c2c4703574d981ccb3",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/listener/MatchGameplayListener.java": {
+    "mtime": 1797186443.702572,
+    "seen": 1797186682.0801737,
+    "ast_hash": "dbbdcc3b9e327561508af6051070b96b",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/listener/MatchListener.java": {
+    "mtime": 1797186519.254265,
+    "seen": 1797186682.0801747,
+    "ast_hash": "88a3ea3e4c7a5517bda651220e9a567c",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/persistence/FileMatchRepository.java": {
+    "mtime": 1797186443.7100391,
+    "seen": 1797186682.0801754,
+    "ast_hash": "726702318e7a0458645e0a8bf6bf0d8a",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/persistence/MatchStateYamlMapper.java": {
+    "mtime": 1797186443.7116315,
+    "seen": 1797186682.080176,
+    "ast_hash": "87cff7fc814bb6ef3f55e5ab75c39f90",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/scheduler/MatchTickScheduler.java": {
+    "mtime": 1797186524.540866,
+    "seen": 1797186682.080177,
+    "ast_hash": "905b66569086c7efd73833627a75abdb",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/sideeffect/PaperEffectExecutor.java": {
+    "mtime": 1797186508.291627,
+    "seen": 1797186682.080178,
+    "ast_hash": "d2aa5fae5863f4bd3c0ab3bd87fab818",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/chat/ChatMessageRenderer.java": {
+    "mtime": 1797186524.63166,
+    "seen": 1797186682.080179,
+    "ast_hash": "5a9aa3e3774a0b5ae6d74489ff167a58",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/chat/DeathDisplayRenderer.java": {
+    "mtime": 1797186577.384758,
+    "seen": 1797186682.08018,
+    "ast_hash": "a7e8f6de0b899a9845d46316d2665eee",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/chat/QuitMessageRenderer.java": {
+    "mtime": 1797186577.0903177,
+    "seen": 1797186682.080181,
+    "ast_hash": "a1ee2b895003e065c229b4111b3fceaa",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/command/MapSettingsRenderer.java": {
+    "mtime": 1797186519.11894,
+    "seen": 1797186682.0801818,
+    "ast_hash": "73d76e3d882d3b9c53b34a0eed185444",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/command/StatusRenderer.java": {
+    "mtime": 1797186519.2091012,
+    "seen": 1797186682.0801826,
+    "ast_hash": "be059bc5d9031d0d0b0d122d1d85f8c1",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/hud/NametagTeams.java": {
+    "mtime": 1797186577.138934,
+    "seen": 1797186682.0801835,
+    "ast_hash": "d30e7faf9b3a1777c3b7d925bf79c3f6",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/hud/PausePresence.java": {
+    "mtime": 1797186577.1414533,
+    "seen": 1797186682.0801845,
+    "ast_hash": "f887f1137e3344caa890dd9a7fa39e5b",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/hud/PlayerListColors.java": {
+    "mtime": 1797186577.1397562,
+    "seen": 1797186682.0801857,
+    "ast_hash": "03861a77fe578c2af94ee61d9dcea7bc",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/hud/ScoreboardRenderer.java": {
+    "mtime": 1797186514.8966205,
+    "seen": 1797186682.0801866,
+    "ast_hash": "00536f733f2520ad38837f448ace30f7",
+    "semantic_hash": ""
+  },
+  "adapter-paper/src/main/java/fr/deffohn/bannerdefender/paper/ui/hud/VictoryDisplayRenderer.java": {
+    "mtime": 1797186551.1757455,
+    "seen": 1797186682.0801873,
+    "ast_hash": "7e65736f201b901129b7bbb5c4a529b3",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/service/ApplicationServices.java": {
+    "mtime": 1797186423.967615,
+    "seen": 1797186682.0801926,
+    "ast_hash": "8edc7ca27fa2e45a3a819128f6acd3ea",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/service/MatchLookup.java": {
+    "mtime": 1797186423.9671779,
+    "seen": 1797186682.0801935,
+    "ast_hash": "5fd686903e6343a94a81e4b349361c55",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/combat/HandleBannerBreak.java": {
+    "mtime": 1797186481.0771315,
+    "seen": 1797186682.0801942,
+    "ast_hash": "293f78b091b4d43aa6a3be5de1d9b6a0",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/combat/HandlePlayerDeath.java": {
+    "mtime": 1797186481.0770123,
+    "seen": 1797186682.0801952,
+    "ast_hash": "388b2fc3a9d577d79d7d22249a7a3b65",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lifecycle/BootstrapMatch.java": {
+    "mtime": 1797186484.5281096,
+    "seen": 1797186682.0801961,
+    "ast_hash": "7ca6d5147857abe9488ca81940979e8f",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lifecycle/ForceMatchVictory.java": {
+    "mtime": 1797186481.0758545,
+    "seen": 1797186682.0801988,
+    "ast_hash": "f2d106ea5d471e2018e322b494c008fc",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lifecycle/PauseMatch.java": {
+    "mtime": 1797186481.0764842,
+    "seen": 1797186682.0801995,
+    "ast_hash": "94c78402cacd9980de74f1d8ecafbd72",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lifecycle/StartMatchCountdown.java": {
+    "mtime": 1797186481.0762389,
+    "seen": 1797186682.0802002,
+    "ast_hash": "9a4baa6b717af3afaa4e66b26d548554",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lifecycle/StopMatch.java": {
+    "mtime": 1797186481.0760365,
+    "seen": 1797186682.080201,
+    "ast_hash": "6f1636cd1cce65941ccf7a6bc638b494",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lifecycle/TickMatch.java": {
+    "mtime": 1797186481.07636,
+    "seen": 1797186682.0802016,
+    "ast_hash": "b85e0569eda7d26f44ef3661cbe60960",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lifecycle/UnpauseMatch.java": {
+    "mtime": 1797186481.0754986,
+    "seen": 1797186682.0802026,
+    "ast_hash": "adae8dad97a3de563a1e9062450da156",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lobby/ConfigureArena.java": {
+    "mtime": 1797186481.0747724,
+    "seen": 1797186682.0802035,
+    "ast_hash": "644e42af36954082c9265a40e7526f21",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lobby/CreateOrResetMatch.java": {
+    "mtime": 1797186481.0752501,
+    "seen": 1797186682.0802042,
+    "ast_hash": "99e17a3fc8036a6604715428d31f2b90",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lobby/JoinTeam.java": {
+    "mtime": 1797186481.0749617,
+    "seen": 1797186682.080205,
+    "ast_hash": "56feb34e6f797174162f31201e99e515",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/lobby/LeaveTeam.java": {
+    "mtime": 1797186481.0751076,
+    "seen": 1797186682.080206,
+    "ast_hash": "ce7f57c4f5f547cb669aa9dbbc112b3e",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/persistence/FinalizeMatchPersistence.java": {
+    "mtime": 1797186481.077294,
+    "seen": 1797186682.0802069,
+    "ast_hash": "f1d05aa46b5360e5c5b776b2430638b6",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/persistence/RecoverPersistedMatch.java": {
+    "mtime": 1797186481.0774124,
+    "seen": 1797186682.0802076,
+    "ast_hash": "21a106b11b220511d993b103a2601ab8",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/presence/HandlePlayerConnect.java": {
+    "mtime": 1797186481.0768378,
+    "seen": 1797186682.0802083,
+    "ast_hash": "6ea1ed5d5ef2df07096385b0bf5f62da",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/presence/HandlePlayerDisconnect.java": {
+    "mtime": 1797186481.0767028,
+    "seen": 1797186682.0802093,
+    "ast_hash": "1e12b64c160f92ca229ee42b852597b2",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/query/GetMatchStatus.java": {
+    "mtime": 1797186481.0778024,
+    "seen": 1797186682.0802102,
+    "ast_hash": "6ffef8b97800709a5cdffedef47d00a0",
+    "semantic_hash": ""
+  },
+  "application/src/main/java/fr/deffohn/bannerdefender/application/usecase/world/SynchronizeDayTime.java": {
+    "mtime": 1797186481.077583,
+    "seen": 1797186682.080211,
+    "ast_hash": "de1d1d45a9049b7a72808b37b0471b29",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/Match.java": {
+    "mtime": 1797186470.0089455,
+    "seen": 1797186682.0802276,
+    "ast_hash": "056e5ecee368fa5ecfd39336dcacfee7",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/MatchRules.java": {
+    "mtime": 1797186434.0849853,
+    "seen": 1797186682.0802286,
+    "ast_hash": "287dbe00043a04813341603f57bb65ed",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/arena/ArenaConfig.java": {
+    "mtime": 1797186457.4618928,
+    "seen": 1797186682.0802293,
+    "ast_hash": "e2e012db767dc936da0d079555aff022",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/arena/BannerObjective.java": {
+    "mtime": 1797186457.4620392,
+    "seen": 1797186682.0802305,
+    "ast_hash": "9c2fc49f0f470fef7446bccb98712339",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/clock/MatchClock.java": {
+    "mtime": 1797186457.4616692,
+    "seen": 1797186682.0802312,
+    "ast_hash": "6e315d10fe4d552b74fea3a53c2b6d36",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/clock/MatchClockState.java": {
+    "mtime": 1797186457.461493,
+    "seen": 1797186682.080232,
+    "ast_hash": "4bd8cca4efb065a8cc711664da2a2a39",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/outcome/WinReason.java": {
+    "mtime": 1797186457.462345,
+    "seen": 1797186682.0802329,
+    "ast_hash": "4ad023a7b9e2beff9a68b4f1f5190097",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/outcome/Winner.java": {
+    "mtime": 1797186469.7061684,
+    "seen": 1797186682.0802338,
+    "ast_hash": "0b18fd47824a2e5dc9f38be158672602",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/phase/GamePhase.java": {
+    "mtime": 1797186457.460637,
+    "seen": 1797186682.0802345,
+    "ast_hash": "8d0a977af0e0c8354eee74115ed2f3e9",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/state/InGamePersistedState.java": {
+    "mtime": 1797186469.6992397,
+    "seen": 1797186682.0802352,
+    "ast_hash": "9764942737d4153a34bbc2203284729f",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/state/MatchSnapshot.java": {
+    "mtime": 1797186469.6751394,
+    "seen": 1797186682.0802362,
+    "ast_hash": "30d404ccbc5e199327a40024f97b4e4f",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/team/Participant.java": {
+    "mtime": 1797186457.4611049,
+    "seen": 1797186682.0802374,
+    "ast_hash": "526d7ce0cac0a5797383f738fb06439b",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/team/ParticipantState.java": {
+    "mtime": 1797186457.460917,
+    "seen": 1797186682.0802383,
+    "ast_hash": "08be6bb9bf0831ef7fa405596faa02ba",
+    "semantic_hash": ""
+  },
+  "domain/src/main/java/fr/deffohn/bannerdefender/domain/match/team/TeamId.java": {
+    "mtime": 1797186457.4612951,
+    "seen": 1797186682.080239,
+    "ast_hash": "ba2a32a1782627c6cba31d3865f0a830",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/match/MatchTest.java": {
+    "mtime": 1797186660.390187,
+    "seen": 1797186682.0802617,
+    "ast_hash": "811a219fd7892a85ca3970f53841f32d",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/match/arena/ArenaConfigTest.java": {
+    "mtime": 1797186543.40162,
+    "seen": 1797186682.0802627,
+    "ast_hash": "527a8a84270e08c840f4e6824178d51c",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/match/arena/BannerObjectiveTest.java": {
+    "mtime": 1797186543.4017487,
+    "seen": 1797186682.0802636,
+    "ast_hash": "14e66109918ab7e8f38e4ba6a9a3d2a2",
+    "semantic_hash": ""
+  },
+  "domain/src/test/java/fr/deffohn/bannerdefender/domain/match/state/MatchStateTest.java": {
+    "mtime": 1797186669.7501357,
+    "seen": 1797186682.0802643,
+    "ast_hash": "ffaae5015c8c12945847ae0108795d29",
+    "semantic_hash": ""
+  },
+  "docs/VICTORY_CONDITIONS.md": {
+    "mtime": 1797161776.326161,
+    "seen": 1797186682.0802786,
+    "ast_hash": "58588fb072e727b904cae10f4d42138f",
+    "semantic_hash": ""
+  }
+}

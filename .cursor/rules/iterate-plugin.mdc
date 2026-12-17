@@ -1,0 +1,16 @@
+---
+description: Banner Defender — build, copy jar, and test server workflow
+globs:
+alwaysApply: true
+---
+
+# Banner Defender iteration
+
+When finishing code changes for this Paper plugin (unless the user asked for docs-only or review-only):
+
+1. Run tests: `JAVA_HOME=~/.local/jdk-21.0.8+9 ./gradlew test`
+2. Build the shaded jar: `JAVA_HOME=~/.local/jdk-21.0.8+9 ./gradlew :bootstrap:build`
+3. Copy to the user's drop folder: `cp bootstrap/build/libs/banner-defender-1.0.0-SNAPSHOT.jar /mnt/d/Downloads/` (Windows `D:\Downloads`; may need elevated/sandbox `all` permissions from WSL)
+4. Remind that the test server needs a full **restart**, not `/reload`, then PLAYTEST.md applies
+
+Jar path in repo: `bootstrap/build/libs/banner-defender-1.0.0-SNAPSHOT.jar`

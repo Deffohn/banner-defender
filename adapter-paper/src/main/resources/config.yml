@@ -1,0 +1,133 @@
+# Seconds shown on screen while teams wait in STARTING before INGAME (default: 10).
+starting-countdown-seconds: 10
+# After match goes live, how long LANDING lasts before PREPARATION (default: 45).
+preparation-delay-seconds: 45
+# How long PREPARATION lasts before ASSAULT (default: 60).
+assault-delay-seconds: 60
+# Maximum match length in seconds; 0 disables the cap (default: 1800).
+max-duration-seconds: 1800
+# Minimum online defenders required to start and to avoid STARTING abort (default: 1).
+min-defenders: 1
+# Minimum online attackers required to start and to avoid STARTING abort (default: 1).
+min-attackers: 1
+# If time expires with this true, defenders win; otherwise no winner (default: true).
+defenders-win-on-timeout: true
+# true: defender deaths eliminate and TP lobby. false: temporary adventure cooldown at lobby, then survival (default: true).
+defender-hardcore: true
+# When defender-hardcore is false, seconds defenders stay in adventure after a fatal hit (default: 180).
+defender-prevent-respawn-countdown: 180
+# During STARTING, abort countdown if a team's online share drops below this percent of roster at start (default: 40).
+starting-abort-online-percent: 40
+
+arena:
+  # Where players wait between rounds; set with /bd set lobby.
+  lobby:
+    world: ''
+    x: 0.0
+    y: 64.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+  # Defender team spawn; set with /bd set defenders.
+  defenders:
+    world: ''
+    x: 0.0
+    y: 64.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+  # Attacker spawn layout — choose ONE mode in "mode" (default: list).
+  # list: YAML sequence below and/or /bd set attackers (need one spawn per online attacker at /bd start).
+  # donut: auto-spread around world center; set donut world + surface-y, then restart server.
+  attackers:
+    mode: list
+    # Example list entries (X/Z snap to block center at .5):
+    # list:
+    # - world: world
+    #   x: -100.5
+    #   y: 64.0
+    #   z: -100.5
+    #   yaw: 90.0
+    #   pitch: 0.0
+    list: []
+    donut:
+      world: ''
+      center-x: 0
+      center-z: 0
+      surface-y: 64
+      min-radius: 250
+      max-radius: 1250
+  # Banner objective block; set with /bd set banner (uses block coords, not TP rules).
+  banner:
+    world: ''
+    x: 0
+    y: 64
+    z: 0
+  # Solid block behind the banner; saved automatically with /bd set banner.
+  banner-support:
+    world: ''
+    x: 0
+    y: 63
+    z: 0
+
+messages:
+  match-lobby: "Banner Defender lobby is open. Use /bd join defenders or /bd join attackers."
+  match-countdown: "The match starts in {0}s."
+  match-landing-started: "The match is live. Landing phase for {0}s."
+  match-landing-countdown: "Preparation begins in {0}s."
+  match-preparation-started: "Preparation phase. PvP is on. Hold the banner until assault."
+  match-assault-countdown: "Assault begins in {0}s."
+  match-assault-started: "Assault phase! Attackers can destroy the banner."
+  match-pvp-enabled: "PvP is now enabled."
+  # Legacy key (victories use victory-chat-* below); kept for old configs.
+  match-banner-destroyed: "The banner was destroyed."
+  victory-title-attacker-solo: "Attacker {0} wins!"
+  victory-chat-attacker-banner: "{0} destroyed the banner."
+  victory-title-attacker-solo-unknown: "Attacker wins!"
+  victory-chat-attacker-banner-unknown: "The banner was destroyed."
+  victory-chat-attacker-forced: "Staff declared attacker {0} the victor."
+  victory-subtitle-banner-destroyed: "Banner destroyed"
+  victory-subtitle-forced: "Forced victory"
+  victory-title-defenders-survived: "Defenders win!"
+  victory-chat-all-attackers-dead: "All attackers have been eliminated."
+  victory-title-defenders-time: "Defenders win!"
+  victory-chat-defenders-time: "Time expired. Defenders hold the banner."
+  victory-title-time-expired: "Time is up"
+  victory-chat-time-expired: "Time expired with no winner."
+  victory-title-forced-defenders: "Defenders win!"
+  victory-chat-forced-defenders: "Staff declared defenders the victors."
+  victory-title-forced: "Match ended"
+  victory-title-stopped: "Match stopped"
+  victory-chat-stopped: "The match was stopped by staff."
+  victory-title-ended: "Match ended"
+  match-defenders-win: "Defenders win."
+  match-attackers-win: "Attacker wins."
+  match-time-expired: "Time is up."
+  match-ended: "The match has ended."
+  match-stopped: "The match was stopped."
+  match-reset: "The match returned to the lobby."
+  match-aborted: "The countdown was cancelled because a team no longer has enough players."
+  match-paused: "The match is paused. Nametags hidden, players invulnerable; movement and timers frozen until staff runs /bd unpause."
+  match-unpaused: "The match is live again."
+  player-match-paused: "You are frozen until staff runs /bd unpause."
+  player-joined-team: "You joined {0}."
+  player-joined-team-broadcast: "{0} joined {1}."
+  player-left-team: "You left your team."
+  player-left-team-broadcast: "{0} left their team."
+  match-forced-victory: "Match ended by staff. Victory: {0}."
+  player-welcome: "Welcome !!"
+  player-reconnection: "You rejoined the match."
+  player-death: "{0} died"
+  player-death-slain: "{0} was slain by {1}"
+  match-resumed: "Banner Defender match restored after server restart."
+  player-spectating: "You are spectating this match."
+  player-eliminated: "{0} was eliminated."
+  player-eliminated-you: "You were eliminated."
+  banner-wrong-phase: "The banner can only be destroyed during assault."
+  banner-pvp-locked: "The banner is protected until PvP is enabled."
+  banner-assault-locked: "The banner is protected until assault phase."
+  banner-attackers-only: "Only attackers can destroy the banner."
+  arena-lobby-set: "Lobby spawn updated."
+  arena-defenders-set: "Defender spawn updated."
+  arena-attackers-set: "Attacker spawn updated."
+  arena-banner-set: "Banner objective set to {0}."

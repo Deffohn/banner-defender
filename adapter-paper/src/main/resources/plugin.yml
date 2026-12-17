@@ -1,0 +1,19 @@
+name: BannerDefender
+version: '1.0.0'
+main: fr.deffohn.bannerdefender.paper.BannerDefenderPlugin
+api-version: '26.3'
+author: deffohn
+description: Sky Defender match rules for Paper 26.3
+website: https://github.com/deffohn/banner-defender
+commands:
+  bd:
+    description: Banner Defender match commands
+    usage: /bd <start|stop|join|leave|set|status>
+    aliases: [bannerdefender]
+permissions:
+  bannerdefender.admin:
+    description: Start, stop, and configure a Banner Defender match
+    default: op
+  bannerdefender.play:
+    description: Join a team and read match status
+    default: true
